@@ -10,8 +10,10 @@ Your books, reading progress, highlights, handwriting, notes, reviews and readin
 ## iCloud (App Store version)
 When iCloud sync is on, Folio keeps a copy of your reading progress, highlights, handwriting, notes, bookmarks, collections, reviews, reading history, book details you edited and some settings in your own private iCloud storage, so your Mac and iPad stay the same. If you also turn on “Keep my books in iCloud too”, the book files are stored there as well. Only you can see this, and Apple handles it under [its privacy policy](https://www.apple.com/legal/privacy/). You can turn sync off in Settings › Sync. To delete what is stored, open your iCloud storage settings, choose Folio and delete its data.
 
-## Looking up book details
-When “Fetch book info automatically” / “Look up new books” is on, Folio sends a book’s title, author or ISBN to Open Library, Apple Books and Google Books to find its cover and description, and downloads the cover. Like every website, these services also see your IP address. Nothing about you or your reading is sent. You can turn this off in Settings; Folio then makes these requests only when you ask it to.
+## Book details
+The App Store version never looks books up online. Covers, titles and descriptions come from your own files or from what you add yourself, so nothing about your books is sent to anyone.
+
+Versions from outside the App Store can look up details. When “Fetch book info automatically” / “Look up new books” is on, they send a book’s title, author or ISBN to Open Library, Apple Books and Google Books to find its cover and description, and download the cover. Like every website, these services also see your IP address. Nothing about you or your reading is sent. You can turn this off in Settings; Folio then makes these requests only when you ask it to.
 
 - [Open Library (Internet Archive)](https://archive.org/about/terms.php)
 - [Apple](https://www.apple.com/legal/privacy/)

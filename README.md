@@ -34,4 +34,4 @@ Sign in to the same Apple Account on both, with iCloud Drive on. Then check that
 Open Folio on both devices with an internet connection and wait a minute. Then check Settings › Sync for a message. If it still doesn't work, please report it.
 
 **A book has the wrong cover or details.**
-Open the book's page to edit its details or look them up again. What you change yourself is kept.
+Folio shows what is stored in the book file. Open the book's page and choose Edit to add your own cover or change the details. What you change yourself is kept. (Versions from outside the App Store can also look details up online.)
